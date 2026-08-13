@@ -1,0 +1,30 @@
+[
+  {
+    "id": "CS101",
+    "title": "Python Programming Essentials",
+    "level": "Beginner",
+    "prerequisites": [],
+    "skills_taught": ["Python", "Variables", "Control Flow"]
+  },
+  {
+    "id": "CS102",
+    "title": "Data Structures & Algorithms",
+    "level": "Intermediate",
+    "prerequisites": ["CS101"],
+    "skills_taught": ["Arrays", "Trees", "Sorting"]
+  },
+  {
+    "id": "AI201",
+    "title": "Introduction to Artificial Intelligence",
+    "level": "Intermediate",
+    "prerequisites": ["CS101"],
+    "skills_taught": ["Machine Learning Basics", "Search Algorithms"]
+  },
+  {
+    "id": "AI301",
+    "title": "Building LLM Agents & Applications",
+    "level": "Advanced",
+    "prerequisites": ["CS102", "AI201"],
+    "skills_taught": ["Prompt Engineering", "RAG", "Agent Architecture"]
+  }
+]
