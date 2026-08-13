@@ -1,0 +1,16 @@
+[
+  {
+    "id": "P1",
+    "name": "Alex",
+    "background": "Non-tech transitioner",
+    "known_skills": [],
+    "target_goal": "Become an AI Application Engineer"
+  },
+  {
+    "id": "P2",
+    "name": "Priya",
+    "background": "Software Developer",
+    "known_skills": ["Python", "Variables", "Control Flow"],
+    "target_goal": "Build Enterprise AI Agents"
+  }
+]
